@@ -1,0 +1,18 @@
+ASSET MANAGEMENT PRO — PAKET PWA
+
+Isi paket:
+- index.html: aplikasi utama
+- manifest.webmanifest: identitas aplikasi untuk pemasangan
+- sw.js: cache aplikasi agar dapat dibuka offline setelah pertama kali dimuat
+- icons/: ikon aplikasi
+
+PENTING:
+Paket PWA harus dipasang dari alamat HTTPS (atau localhost). Membuka index.html langsung dari folder Download/file:// tetap bisa menjalankan aplikasi web, tetapi fitur instalasi PWA dan service worker tidak aktif.
+
+Cara menggunakan:
+1. Unggah seluruh isi folder/paket ini ke hosting statis yang menyediakan HTTPS.
+2. Buka alamat HTTPS tersebut di Chrome Android.
+3. Pilih menu Chrome (tiga titik) > Install app / Tambahkan ke layar utama.
+4. Buka aplikasi dari ikon Asset Pro.
+
+Data aset saat ini tetap menggunakan localStorage browser pada perangkat tersebut. Backup JSON secara berkala. PWA/offline tidak otomatis menyinkronkan data antarperangkat dan bukan pengganti database server.
